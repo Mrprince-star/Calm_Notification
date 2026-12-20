@@ -180,3 +180,30 @@ footer.site-footer {
 footer.site-footer a { color: var(--brand); }
 .section-title { text-align: center; margin-bottom: 8px; }
 .section-sub { text-align: center; color: var(--muted); margin-bottom: 28px; }
+
+/* Native edition product page */
+.product-page{--brand:#3156bd;--bg:#f5f7ff;--text:#172039;--muted:#475569;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.product-page h1,.product-page h2,.product-page h3,.product-page .logo-text{font-family:inherit;line-height:1.2}
+.product-page .container{max-width:1120px}
+.product-page header.site-header{background:#253f91}
+.product-page .product-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center;padding:40px 0 24px}
+.product-page h1{font-size:clamp(2.4rem,5vw,4.4rem);letter-spacing:-.045em;margin:12px 0 20px}
+.product-page h2{font-size:clamp(1.5rem,3vw,2.25rem);letter-spacing:-.025em}
+.product-page .eyebrow{font-size:.75rem;letter-spacing:.13em;font-weight:750;color:var(--brand)}
+.product-page .lead{font-size:1.12rem;color:var(--muted);max-width:44rem}
+.product-hero .btn-row{justify-content:flex-start;margin-top:24px}
+.product-page .hero-note{font-size:.82rem;color:var(--muted)}
+.product-visual{max-width:400px;width:100%;justify-self:center;background:#fff;border:1px solid #dce3f5;border-radius:28px;padding:24px;box-shadow:0 16px 48px #273d8212}
+.preview-title{font-weight:750;color:#fff;background:#3156bd;border-radius:12px;padding:16px}
+.sample-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sample-metrics>div{background:#edf2ff;border-radius:14px;padding:14px}
+.sample-metrics strong,.sample-metrics span{display:block}
+.sample-metrics strong{font-size:1.6rem}
+.sample-metrics span{font-size:.8rem;color:#475569}
+.sample-row{display:flex;justify-content:space-between;gap:8px;padding:16px 0;border-bottom:1px solid #e2e8f0}
+.sample-row span{font-weight:650;color:#3156bd}
+.product-page .feature-card{padding:28px}
+.product-page .release-panel{text-align:center;background:#eaf0ff}
+.product-page a:focus-visible,.product-page summary:focus-visible{outline:3px solid #b46b00;outline-offset:4px}
+.product-page nav.site-nav a{padding:5px 0}
+@media(max-width:720px){.product-page .product-hero{grid-template-columns:1fr;gap:24px;padding-top:12px}.product-page .container{padding-inline:20px}.product-page main{padding-top:24px}.product-page .card{padding:20px}.product-page nav.site-nav{gap:12px}}
