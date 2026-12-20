@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — Calm Notifications</title>
-<meta name="description" content="Calm Notifications privacy policy: what data is used, how it's handled, and why your notification content is never read or stored.">
+<meta name="description" content="Calm Notifications privacy policy: notification access, local metadata, advertising and website privacy in the native preview.">
 <link rel="canonical" href="https://app.faithfulbiz.com.ng/calm-notifications/privacy.html">
 <meta property="og:site_name" content="Calm Notifications">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -46,38 +46,19 @@
   <section>
     <div class="card">
       <h1 class="serif" style="margin-top:0;">Privacy Policy</h1>
-      <p style="color:var(--muted);font-size:14px;">Last Updated: July 6, 2026</p>
+      <p style="color:var(--muted);font-size:14px;">Updated for native preview: December 20, 2026</p>
 
-      <h2>Introduction</h2>
-      <p>Calm Notifications is a free Android app that helps you reduce notification overload by letting you choose which apps deliver notifications instantly ("Priority") and which apps are grouped into scheduled summaries ("Batched").</p>
-      <p>Your privacy is important. This Privacy Policy explains what information the app uses and how it is handled.</p>
-
-      <h2>Notification Listener Permission</h2>
-      <p>Calm Notifications requires Android's Notification Listener permission to provide its core features.</p>
-      <p>When this permission is enabled, the app reads only:</p>
-      <ul>
-        <li>The app name (for example, "WhatsApp")</li>
-        <li>The app's package name</li>
-      </ul>
-      <p>The app does not read, store, or send the content of your notifications. This includes notification titles, messages, text, images, or attachments.</p>
-
-      <h2>Data Storage</h2>
-      <p>All app data is stored locally on your device. This includes your Priority and Batched app settings, and notification counts and related preferences.</p>
-      <p>Calm Notifications does not have a backend server, does not create user accounts, and does not upload your data to the internet.</p>
-
-      <h2>Advertising</h2>
-      <p>Calm Notifications may display advertisements through Google AdMob. Google AdMob may collect advertising identifiers and other information as described in Google's own Privacy Policy to provide, measure, and improve advertisements.</p>
-      <p>Please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> to learn more about how Google processes this information.</p>
-
-      <h2>Data Sharing</h2>
-      <p>Calm Notifications does not sell your personal data, and does not share your locally stored notification settings or statistics with third parties.</p>
-
-      <h2>Your Choices</h2>
-      <p>You can stop the app from accessing notifications at any time by disabling the Notification Listener permission in your Android settings. You may also uninstall the app whenever you choose.</p>
-
-      <h2>Changes to This Privacy Policy</h2>
-      <p>This Privacy Policy may be updated from time to time. The latest version will always be available at this same URL.</p>
-
+      <p>This notice describes the rebuilt native edition currently in private testing. Earlier versions may operate differently; this is not a certification of their behavior.</p>
+      <h2>Notification access</h2>
+      <p>Android's notification listener permission grants broad access to notifications, potentially including sensitive content. The rebuilt summary engine uses app identifiers, notification keys transformed into fingerprints, timestamps, categories and flags to select and count eligible alerts. It does not store message titles, bodies, images or attachments. Original notifications remain available.</p>
+      <h2>Local storage and choices</h2>
+      <p>Selected apps, schedules, pending notification records and settings are stored locally. Successful summaries remove the corresponding pending records. You can pause capture, delete local notification records in Privacy settings, revoke notification access in Android or uninstall the app. The core summary engine does not require an account or backend.</p>
+      <h2>Advertising and internet access</h2>
+      <p>Private debug builds include Google test advertising and consent tools. These SDKs may process device identifiers, IP addresses and interaction data. They may initialize independently of the app's advertising controls. The current unsigned release build excludes these SDKs. Any public advertising integration will require separate review and updated disclosures. Notification records are not supplied to ad requests by the summary engine. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+      <h2>Website and support</h2>
+      <p>Hosting providers may process request information such as IP addresses and browser details. Other pages may use Cloudflare Web Analytics or externally hosted fonts. If you email support, your message and contact details are used to respond. Please do not send private messages, notification contents or signing credentials.</p>
+      <h2>Updates</h2>
+      <p>This notice will be reviewed before the public native release.</p>
       <h2>Contact</h2>
       <p>Questions about this Privacy Policy? Email <a href="mailto:faithfulbizteam@gmail.com">faithfulbizteam@gmail.com</a>.</p>
     </div>
